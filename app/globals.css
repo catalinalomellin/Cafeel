@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple customizations to match the design */
+html, body, #__next { height: 100%; }
+body { background: #0f1720; } /* dark bg to match preview around phones */
+.main-bg {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fff5 100%);
+}
+.input-card {
+  background: #fbfff6;
+  border: 2px solid #dfead6;
+  border-radius: 12px;
+  padding: 10px;
+}
+.btn-primary {
+  background: linear-gradient(180deg, #c7efc6, #a6df9e);
+  color: #07130a;
+}
+.logo-title { font-family: Inter, sans-serif; }
