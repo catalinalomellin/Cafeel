@@ -36,6 +36,8 @@ export default function SocialButtons() {
         <img src="/facebook.svg" alt="fb" className="w-6 h-6" />
         Facebook
       </button>
+      
+
     </div>
   )
 }

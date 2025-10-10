@@ -13,6 +13,7 @@ export default function RegisterForm() {
   const handleRegister = async (e: React.FormEvent) => {
     e.preventDefault();
     try {
+      console.log("Datos enviados a Firebase:", { name, email, password }); 
       const user = await createUserWithEmailAndPassword(auth, email, password);
       if (user && user.user) {
         await updateProfile(user.user, { displayName: name });

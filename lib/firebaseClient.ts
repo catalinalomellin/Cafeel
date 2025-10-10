@@ -1,5 +1,5 @@
 import { initializeApp, getApps, getApp } from "firebase/app";
-import { getAuth } from "firebase/auth"; // ✅ importante: solo import desde "firebase/auth" (web)
+import { getAuth } from "firebase/auth"; 
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
